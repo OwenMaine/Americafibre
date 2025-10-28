@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - American Fiberglass Corporation</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'pitch': '#1a1a1a', // A deep black/charcoal
+                        'silver': '#c0c0c0', // Classic silver
+                        'glass': '#e0f2f1', // A very light, seafoam/glass color
+                        'violet': '#8b5cf6', // A vibrant violet
+                        'wine-red': '#9f1239', // A deep wine red
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* A subtle glass-like overlay for the page header */
+        .header-overlay {
+            background-color: rgba(26, 26, 26, 0.7); /* Pitch with 70% opacity */
+        }
+        
+        /* Custom focus styles for the form */
+        .form-input:focus {
+            border-color: #8b5cf6; /* violet */
+            box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.3);
+            outline: none;
+        }
+    </style>
+</head>
+<body class="bg-white font-sans">
+
+    <nav class="bg-white/90 sticky top-0 z-50 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="flex items-center space-x-2 text-2xl font-bold text-pitch">
+                    <i class="fa-solid fa-layer-group text-violet"></i>
+                    <span>American Fiberglass</span>
+                </a>
+                
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="index.html" class="text-gray-600 hover:text-violet transition duration-300">Home</a>
+                    <a href="about.html" class="text-gray-600 hover:text-violet transition duration-300">About</a>
+                    <a href="services.html" class="text-gray-600 hover:text-violet transition duration-300">Services</a>
+                    <a href="industries.html" class="text-gray-600 hover:text-violet transition duration-300">Industries</a>
+                    <a href="contact.html" class="text-pitch font-semibold border-b-2 border-violet">Contact</a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-2 text-wine-red font-medium">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>941-229-6857</span>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-pitch">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative h-[40vh] md:h-[50vh] flex items-center justify-center text-white overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="images/11.jpg" alt="Contact support" class="w-full h-full object-cover">
+            <div class="absolute inset-0 header-overlay"></div>
+        </div>
+        
+        <div class="relative z-10 text-center p-6 wow animate__animated animate__fadeInDown">
+            <h1 class="text-4xl md:text-6xl font-extrabold">
+                Get In Touch
+            </h1>
+            <p class="text-xl text-silver mt-4">
+                We're here to help. Let's talk about your project.
+            </p>
+        </div>
+    </header>
+
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12">
+                
+                <div class="bg-glass p-8 rounded-lg shadow-lg wow animate__animated animate__fadeInLeft">
+                    <h2 class="text-3xl font-bold text-pitch mb-6">Send Us a Message</h2>
+                    <form action="#" method="POST">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="first-name" class="block text-sm font-medium text-gray-700 mb-1">First Name</label>
+                                <input type="text" id="first-name" name="first-name" class="w-full px-4 py-3 border border-gray-300 rounded-lg form-input transition duration-300" required>
+                            </div>
+                            <div>
+                                <label for="last-name" class="block text-sm font-medium text-gray-700 mb-1">Last Name</label>
+                                <input type="text" id="last-name" name="last-name" class="w-full px-4 py-3 border border-gray-300 rounded-lg form-input transition duration-300" required>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                                <input type="email" id="email" name="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg form-input transition duration-300" required>
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Phone (Optional)</label>
+                                <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg form-input transition duration-300">
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Subject</label>
+                            <input type="text" id="subject" name="subject" class="w-full px-4 py-3 border border-gray-300 rounded-lg form-input transition duration-300" required>
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                            <textarea id="message" name="message" rows="6" class="w-full px-4 py-3 border border-gray-300 rounded-lg form-input transition duration-300" required></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full bg-violet text-white font-bold py-4 px-8 rounded-lg text-lg hover:bg-opacity-90 transition duration-300 shadow-lg">
+                                Submit Request
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="wow animate__animated animate__fadeInRight" data-wow-delay="0.2s">
+                    <h2 class="text-3xl font-bold text-pitch mb-6">Contact Information</h2>
+                    <p class="text-lg text-gray-700 mb-8">
+                        You can also reach us directly by phone or email. We look forward to hearing from you.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-wine-red text-white w-12 h-12 rounded-full flex items-center justify-center text-xl flex-shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-pitch">Phone</h3>
+                                <p class="text-gray-600">Call us for immediate assistance.</p>
+                                <a href="tel:941-229-6857" class="text-lg text-violet font-medium hover:underline">941-229-6857</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-wine-red text-white w-12 h-12 rounded-full flex items-center justify-center text-xl flex-shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-pitch">Email</h3>
+                                <p class="text-gray-600">Send us your questions or project specs.</p>
+                                <a href="mailto:Support@amerifiberglass.com" class="text-lg text-violet font-medium hover:underline">Support@amerifiberglass.com</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-wine-red text-white w-12 h-12 rounded-full flex items-center justify-center text-xl flex-shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-pitch">Address</h3>
+                                <p class="text-gray-600">Visit our facility (by appointment).</p>
+                                <p class="text-lg text-gray-800 font-medium">
+                                    5916 Sandphil Rd,<br>
+                                    Sarasota, FL 34232
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-pitch text-white">
+        <div class="container mx-auto px-6 text-center">
+            <div class="wow animate__animated animate__fadeInUp">
+                <i class="fa-solid fa-clock text-6xl text-violet mb-6"></i>
+                <h2 class="text-3xl font-bold mb-4">Business Hours</h2>
+                <p class="text-xl text-silver mb-2">
+                    Monday – Friday: <span class="text-white font-semibold">8:00 AM – 5:00 PM</span>
+                </p>
+                <p class="text-xl text-silver">
+                    Saturday – Sunday: <span class="text-white font-semibold">Closed</span>
+                </p>
+                <p class="text-silver mt-4">
+                    Appointments available outside of standard hours upon request.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-pitch text-silver pt-16 pb-8 border-t border-gray-700">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <a href="index.html" class="flex items-center space-x-2 text-2xl font-bold text-white mb-4">
+                        <i class="fa-solid fa-layer-group text-violet"></i>
+                        <span>American Fiberglass</span>
+                    </a>
+                    <p class="text-gray-400 mb-4">
+                        Manufacturing and distribution of high-quality fiberglass products.
+                    </p>
+                    <p class="text-gray-400">
+                        5916 Sandphil Rd,<br>
+                        Sarasota, FL 34232
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="hover:text-violet transition duration-300">About Us</a></li>
+                        <li><a href="services.html" class="hover:text-violet transition duration-300">Services</a></li>
+                        <li><a href="industries.html" class="hover:text-violet transition duration-300">Industries Served</a></li>
+                        <li><a href="contact.html" class="hover:text-violet transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Core Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="services.html#molding" class="hover:text-violet transition duration-300">Custom Molding</a></li>
+                        <li><a href="services.html#distribution" class="hover:text-violet transition duration-300">Distribution</a></li>
+                        <li><a href="services.html#repair" class="hover:text-violet transition duration-300">Repair & Restoration</a></li>
+                        <li><a href="services.html#fabrication" class="hover:text-violet transition duration-300">Fabrication</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Get In Touch</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-center space-x-3">
+                            <i class="fa-solid fa-phone text-violet"></i>
+                            <a href="tel:941-229-6857" class="hover:text-violet">941-229-6857</a>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fa-solid fa-envelope text-violet"></i>
+                            <a href="mailto:Support@amerifiberglass.com" class="hover:text-violet">Support@amerifiberglass.com</a>
+                        </li>
+                    </ul>
+                    <div class="flex space-x-4 mt-6">
+                        
+                </div>
+            </div>
+            
+            <hr class="border-gray-700">
+            
+            <div class="text-center text-gray-500 pt-8">
+                &copy; <span id="current-year"></span> American Fiberglass Corporation. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', (event) => {
+            
+            // 1. Initialize WOW.js
+            new WOW().init();
+
+            // 2. Set Current Year in Footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+</html>

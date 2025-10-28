@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industries Served - American Fiberglass Corporation</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'pitch': '#1a1a1a', // A deep black/charcoal
+                        'silver': '#c0c0c0', // Classic silver
+                        'glass': '#e0f2f1', // A very light, seafoam/glass color
+                        'violet': '#8b5cf6', // A vibrant violet
+                        'wine-red': '#9f1239', // A deep wine red
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* A subtle glass-like overlay for the page header */
+        .header-overlay {
+            background-color: rgba(26, 26, 26, 0.7); /* Pitch with 70% opacity */
+        }
+        
+        /* Style for the icon-based industry cards */
+        .industry-icon-card {
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+        }
+        .industry-icon-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            border-color: #e0f2f1; /* 'glass' color */
+        }
+    </style>
+</head>
+<body class="bg-white font-sans">
+
+    <nav class="bg-white/90 sticky top-0 z-50 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="flex items-center space-x-2 text-2xl font-bold text-pitch">
+                    <i class="fa-solid fa-layer-group text-violet"></i>
+                    <span>American Fiberglass</span>
+                </a>
+                
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="index.html" class="text-gray-600 hover:text-violet transition duration-300">Home</a>
+                    <a href="about.html" class="text-gray-600 hover:text-violet transition duration-3m00">About</a>
+                    <a href="services.html" class="text-gray-600 hover:text-violet transition duration-300">Services</a>
+                    <a href="industries.html" class="text-pitch font-semibold border-b-2 border-violet">Industries</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-violet transition duration-300">Contact</a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-2 text-wine-red font-medium">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>941-229-6857</span>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-pitch">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative h-[40vh] md:h-[50vh] flex items-center justify-center text-white overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="images/10.jpg" alt="Diverse industrial applications" class="w-full h-full object-cover">
+            <div class="absolute inset-0 header-overlay"></div>
+        </div>
+        
+        <div class="relative z-10 text-center p-6 wow animate__animated animate__fadeInDown">
+            <h1 class="text-4xl md:text-6xl font-extrabold">
+                Industries We Serve
+            </h1>
+            <p class="text-xl text-silver mt-4">
+                Versatile Solutions for Demanding Sectors
+            </p>
+        </div>
+    </header>
+
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-pitch mb-4 wow animate__animated animate__fadeInUp">
+                Adaptable Expertise for Any Market
+            </h2>
+            <p class="text-lg text-gray-700 max-w-3xl mx-auto wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+                Our lightweight, durable, and corrosion-resistant fiberglass products are trusted by leaders in the nation's most demanding industries. We have the experience to meet your sector's unique compliance and performance standards.
+            </p>
+        </div>
+    </section>
+
+    <section class="py-20 bg-glass">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8" id="industries-grid">
+
+                <div class="bg-white p-6 rounded-lg shadow-md text-center industry-icon-card reveal-item">
+                    <i class="fa-solid fa-ship text-6xl text-violet mb-5"></i>
+                    <h3 class="text-2xl font-semibold text-pitch mb-2">Marine</h3>
+                    <p class="text-gray-600">Hulls, decks, stringers, and custom components for recreational and commercial vessels.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-md text-center industry-icon-card reveal-item">
+                    <i class="fa-solid fa-car-on text-6xl text-wine-red mb-5"></i>
+                    <h3 class="text-2xl font-semibold text-pitch mb-2">Automotive</h3>
+                    <p class="text-gray-600">Lightweight body panels, fairings, and custom parts for cars, trucks, and specialty vehicles.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-md text-center industry-icon-card reveal-item">
+                    <i class="fa-solid fa-hard-hat text-6xl text-violet mb-5"></i>
+                    <h3 class="text-2xl font-semibold text-pitch mb-2">Construction</h3>
+                    <p class="text-gray-600">Durable, non-corrosive panels, forms, and custom architectural elements.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-md text-center industry-icon-card reveal-item">
+                    <i class="fa-solid fa-plane-up text-6xl text-wine-red mb-5"></i>
+                    <h3 class="text-2xl font-semibold text-pitch mb-2">Aerospace</h3>
+                    <p class="text-gray-600">High-strength, low-weight components for aircraft interiors and ground support equipment.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-md text-center industry-icon-card reveal-item">
+                    <i class="fa-solid fa-bolt text-6xl text-wine-red mb-5"></i>
+                    <h3 class="text-2xl font-semibold text-pitch mb-2">Energy & Utilities</h3>
+                    <p class="text-gray-600">Non-conductive, corrosion-resistant housings, and structures for the power industry.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-md text-center industry-icon-card reveal-item">
+                    <i class="fa-solid fa-industry text-6xl text-violet mb-5"></i>
+                    <h3 class="text-2xl font-semibold text-pitch mb-2">Industrial</h3>
+                    <p class="text-gray-600">Tanks, pipes, ducting, and equipment covers for harsh manufacturing environments.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md text-center industry-icon-card reveal-item">
+                    <i class="fa-solid fa-person-swimming text-6xl text-wine-red mb-5"></i>
+                    <h3 class="text-2xl font-semibold text-pitch mb-2">Recreation</h3>
+                    <p class="text-gray-600">Pools, slides, and durable components for theme parks and recreational equipment.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-md text-center industry-icon-card reveal-item">
+                    <i class="fa-solid fa-star text-6xl text-violet mb-5"></i>
+                    <h3 class="text-2xl font-semibold text-pitch mb-2">...And Yours</h3>
+                    <p class="text-gray-600">Bring us your unique challenge. We specialize in developing custom solutions for niche markets.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-pitch text-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="wow animate__animated animate__fadeInLeft">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                        A Partner for Any Challenge
+                    </h2>
+                    <p class="text-lg text-silver mb-4">
+                        Is your industry not on the list? Don't worry. Our core business is solving complex problems with custom-engineered composites.
+                    </p>
+                    <p class="text-lg text-silver mb-6">
+                        Our engineering team thrives on new challenges and is ready to partner with you to develop a fiberglass solution that meets your exact performance, budget, and timeline requirements.
+                    </p>
+                    <a href="contact.html" class="bg-violet text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-opacity-90 transition duration-300">
+                        Discuss Your Project
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center justify-center space-x-8 wow animate__animated animate__fadeInRight">
+                    <i class="fa-solid fa-compass-drafting text-8xl text-silver opacity-50"></i>
+                    <i class="fa-solid fa-plus text-5xl text-violet"></i>
+                    <i class="fa-solid fa-gears text-8xl text-silver opacity-50"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="bg-pitch text-silver pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <a href="index.html" class="flex items-center space-x-2 text-2xl font-bold text-white mb-4">
+                        <i class="fa-solid fa-layer-group text-violet"></i>
+                        <span>American Fiberglass</span>
+                    </a>
+                    <p class="text-gray-400 mb-4">
+                        Manufacturing and distribution of high-quality fiberglass products.
+                    </p>
+                    <p class="text-gray-400">
+                        5916 Sandphil Rd,<br>
+                        Sarasota, FL 34232
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="hover:text-violet transition duration-300">About Us</a></li>
+                        <li><a href="services.html" class="hover:text-violet transition duration-300">Services</a></li>
+                        <li><a href="industries.html" class="hover:text-violet transition duration-300">Industries Served</a></li>
+                        <li><a href="contact.html" class="hover:text-violet transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Core Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="services.html#molding" class="hover:text-violet transition duration-300">Custom Molding</a></li>
+                        <li><a href="services.html#distribution" class="hover:text-violet transition duration-300">Distribution</a></li>
+                        <li><a href="services.html#repair" class="hover:text-violet transition duration-300">Repair & Restoration</a></li>
+                        <li><a href="services.html#fabrication" class="hover:text-violet transition duration-300">Fabrication</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Get In Touch</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-center space-x-3">
+                            <i class="fa-solid fa-phone text-violet"></i>
+                            <a href="tel:941-229-6857" class="hover:text-violet">941-229-6857</a>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fa-solid fa-envelope text-violet"></i>
+                            <a href="mailto:Support@amerifiberglass.com" class="hover:text-violet">Support@amerifiberglass.com</a>
+                        </li>
+                    </ul>
+                    <div class="flex space-x-4 mt-6">
+                        
+                </div>
+            </div>
+            
+            <hr class="border-gray-700">
+            
+            <div class="text-center text-gray-500 pt-8">
+                &copy; <span id="current-year"></span> American Fiberglass Corporation. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', (event) => {
+            
+            // 1. Initialize WOW.js
+            new WOW().init();
+
+            // 2. Initialize ScrollReveal.js
+            const sr = ScrollReveal({
+                distance: '50px',
+                duration: 1000,
+                easing: 'ease-in-out',
+                reset: false
+            });
+
+            // Staggered animation for the industry cards
+            sr.reveal('.reveal-item', {
+                interval: 150,
+                origin: 'bottom',
+                scale: 0.95
+            });
+
+            // 3. Set Current Year in Footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+</html>
